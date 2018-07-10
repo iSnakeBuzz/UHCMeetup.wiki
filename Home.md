@@ -23,3 +23,5 @@ CMD:SAY TEST
 LOBBY
 KIT:MENUNAME
 ```
+
+MongoDB Basic Tutorial:
