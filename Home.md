@@ -24,4 +24,5 @@ LOBBY
 KIT:MENUNAME
 ```
 
-MongoDB Basic Tutorial:
+Installation Tutorial:
+https://www.youtube.com/watch?v=zPdfUXGMEPs
